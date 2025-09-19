@@ -1,0 +1,10 @@
+# Jetbrains
+.idea/
+# Visual Studio Code
+.vscode/
+# FVM Version Cache
+.fvm/
+# build cache
+build/
+# Dart cache
+.dart_tool/
